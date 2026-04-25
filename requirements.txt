@@ -1,0 +1,10 @@
+streamlit
+qdrant-client
+sentence-transformers
+torch
+python-dotenv
+google-genai
+GitPython
+tree-sitter-language-pack
+tree-sitter-languages
+tree-sitter
